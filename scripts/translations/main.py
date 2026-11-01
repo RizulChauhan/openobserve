@@ -30,6 +30,8 @@ import os
 import sys
 
 from translator import (
+import utils.transport
+import utils.session
     SOURCE_LOCALE,
     build_locale,
     build_module_glossary,
